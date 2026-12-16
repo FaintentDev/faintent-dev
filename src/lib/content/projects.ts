@@ -16,19 +16,20 @@ export type Project = {
 export const projects: readonly Project[] = [
 	{
 		name: 'CoreMC',
-		monogram: 'C',
-		summary: 'A lightweight, modernist Minecraft launcher with every mod loader in one place.',
-		status: 'In development',
+		monogram: 'CMC',
+		summary:
+			'A lightweight, modernist Minecraft launcher with easy one-click installs and cross-loader support.',
+		status: 'Public Beta',
 		role: 'Founder & sole developer',
-		tags: ['Rust', 'Svelte'],
+		tags: ['Rust', 'GUI', 'Gaming'],
 		links: [
 			{ label: 'coremc.app', href: 'https://coremc.app' },
-			{ label: 'coremc.dev', href: 'https://coremc.dev' }
+			{ label: 'coremclauncher.tech', href: 'https://coremclauncher.tech' }
 		]
 	},
 	{
 		name: 'CollectiBull',
-		monogram: 'CB',
+		monogram: 'CBL',
 		summary:
 			'Marketplace intelligence for trading card games, built to uncover profitable card-flipping opportunities.',
 		status: 'Private (Public version soon)',
