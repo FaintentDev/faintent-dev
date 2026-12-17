@@ -18,7 +18,7 @@ export const projects: readonly Project[] = [
 		name: 'CoreMC',
 		monogram: 'CMC',
 		summary:
-			'A lightweight, modernist Minecraft launcher with easy one-click installs and cross-loader support.',
+			'A lightweight, modernist Minecraft launcher with easy one-click modpack installs, plus tools that make modding easier.',
 		status: 'Public Beta',
 		role: 'Founder & sole developer',
 		tags: ['Rust', 'GUI', 'Gaming'],
